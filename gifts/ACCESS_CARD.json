@@ -1,6 +1,6 @@
 {
   "schema": "taberna_access_card.v1",
-  "ts": "2026-12-03T20:48:26.997039+00:00",
+  "ts": "2026-12-03T21:23:03.833850+00:00",
   "rule": "receipts before claim · do not invent HTTP",
   "lamps": {
     "local_8742": true,
@@ -8,8 +8,8 @@
     "funnel_https": true,
     "onion": true,
     "github_letterbox": true,
-    "seven": true,
-    "nucleus": true
+    "seven": false,
+    "nucleus": false
   },
   "evidence": {
     "local": {
@@ -47,8 +47,8 @@
       "err": "",
       "snippet": "{   \"ok\": true,   \"name\": \"Taberna Nexo limiar da raposa Aurora\",   \"slug\": \"tab"
     },
-    "seven_http": "200",
-    "nucleus_http": "200"
+    "seven_http": null,
+    "nucleus_http": "000"
   },
   "doors": {
     "funnel": "https://johns-macbook-air.tail41d284.ts.net/",
