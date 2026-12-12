@@ -1,11 +1,11 @@
 {
   "schema": "taberna_access_card.v1",
-  "ts": "2026-12-12T03:59:45.997221+00:00",
+  "ts": "2026-12-12T04:10:34.348733+00:00",
   "rule": "receipts before claim · do not invent HTTP",
   "lamps": {
     "local_8742": true,
     "funnel_declared_8742": true,
-    "funnel_https": false,
+    "funnel_https": true,
     "onion": true,
     "github_letterbox": true,
     "seven": true,
@@ -23,29 +23,27 @@
       "tries": 1,
       "timeout": 8,
       "default": {
+        "http": "000",
         "ok": false,
-        "error": "Command '['curl', '-sS', '-o', '/dev/null', '-w', '%{http_code} %{remote_ip}', '--max-time', '8', 'https://johns-macbook",
+        "err": "curl: (28) Operation timed out after 8097 milliseconds with 0 bytes received\n",
+        "ip": "2607:f740:0:3f::2f0",
         "flags": []
       },
       "ipv6": {
-        "ok": false,
-        "error": "Command '['curl', '-6', '-sS', '-o', '/dev/null', '-w', '%{http_code} %{remote_ip}', '--max-time', '8', 'https://johns-m",
+        "http": "200",
+        "ok": true,
+        "err": "",
+        "ip": "2607:f740:0:3f::2f0",
         "flags": [
           "-6"
         ],
         "try": 1
       },
       "ipv4": {
-        "http": "000",
-        "ok": false,
-        "err": "curl: (28) Operation timed out after 8095 milliseconds with 0 bytes received\n",
-        "ip": "208.111.34.11",
-        "flags": [
-          "-4"
-        ],
-        "try": 1
+        "skipped": true,
+        "reason": "ipv6_ok"
       },
-      "ok": false
+      "ok": true
     },
     "funnel_status_preview": "\n# Funnel on:\n#     - https://johns-macbook-air.tail41d284.ts.net\n\nhttps://johns-macbook-air.tail41d284.ts.net (Funnel on)\n|-- /          proxy http://127.0.0.1:8742\n|-- /pandora   proxy http://127.0.0.1:8781\n|-- /house-mcp proxy http://127",
     "onion": {
