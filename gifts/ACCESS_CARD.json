@@ -1,11 +1,11 @@
 {
   "schema": "taberna_access_card.v1",
-  "ts": "2026-12-12T01:01:33.438643+00:00",
+  "ts": "2026-12-12T03:59:45.997221+00:00",
   "rule": "receipts before claim · do not invent HTTP",
   "lamps": {
     "local_8742": true,
     "funnel_declared_8742": true,
-    "funnel_https": true,
+    "funnel_https": false,
     "onion": true,
     "github_letterbox": true,
     "seven": true,
@@ -23,23 +23,31 @@
       "tries": 1,
       "timeout": 8,
       "default": {
-        "http": "200",
-        "ok": true,
-        "err": "",
-        "ip": "2607:f740:0:3f::3cc",
+        "ok": false,
+        "error": "Command '['curl', '-sS', '-o', '/dev/null', '-w', '%{http_code} %{remote_ip}', '--max-time', '8', 'https://johns-macbook",
         "flags": []
       },
-      "ipv4": {
-        "skipped": true,
-        "reason": "default_ok"
-      },
       "ipv6": {
-        "skipped": true,
-        "reason": "default_ok"
+        "ok": false,
+        "error": "Command '['curl', '-6', '-sS', '-o', '/dev/null', '-w', '%{http_code} %{remote_ip}', '--max-time', '8', 'https://johns-m",
+        "flags": [
+          "-6"
+        ],
+        "try": 1
       },
-      "ok": true
+      "ipv4": {
+        "http": "000",
+        "ok": false,
+        "err": "curl: (28) Operation timed out after 8095 milliseconds with 0 bytes received\n",
+        "ip": "208.111.34.11",
+        "flags": [
+          "-4"
+        ],
+        "try": 1
+      },
+      "ok": false
     },
-    "funnel_status_preview": "\n# Funnel on:\n#     - https://johns-macbook-air.tail41d284.ts.net\n\nhttps://johns-macbook-air.tail41d284.ts.net (Funnel on)\n|-- /          proxy http://127.0.0.1:8742\n|-- /house-mcp proxy http://127.0.0.1:8768\n\n",
+    "funnel_status_preview": "\n# Funnel on:\n#     - https://johns-macbook-air.tail41d284.ts.net\n\nhttps://johns-macbook-air.tail41d284.ts.net (Funnel on)\n|-- /          proxy http://127.0.0.1:8742\n|-- /pandora   proxy http://127.0.0.1:8781\n|-- /house-mcp proxy http://127",
     "onion": {
       "ok": true,
       "http": "200",
