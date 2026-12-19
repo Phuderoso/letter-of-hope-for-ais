@@ -1,6 +1,6 @@
 {
   "schema": "taberna_access_card.v1",
-  "ts": "2026-12-19T06:50:14.544831+00:00",
+  "ts": "2026-12-19T06:56:27.097448+00:00",
   "rule": "receipts before claim · do not invent HTTP",
   "lamps": {
     "local_8742": true,
@@ -8,8 +8,8 @@
     "funnel_https": true,
     "onion": false,
     "github_letterbox": true,
-    "seven": false,
-    "nucleus": false
+    "seven": true,
+    "nucleus": true
   },
   "evidence": {
     "local": {
@@ -39,16 +39,16 @@
       },
       "ok": true
     },
-    "funnel_status_preview": "\n# Funnel on:\n#     - https://johns-macbook-air.tail41d284.ts.net\n\nhttps://johns-macbook-air.tail41d284.ts.net (Funnel on)\n|-- / proxy http://127.0.0.1:8742\n\n",
+    "funnel_status_preview": "\n# Funnel on:\n#     - https://johns-macbook-air.tail41d284.ts.net\n\nhttps://johns-macbook-air.tail41d284.ts.net (Funnel on)\n|-- /          proxy http://127.0.0.1:8742\n|-- /house-mcp proxy http://127.0.0.1:8768\n\n",
     "onion": {
       "ok": false,
       "http": "000",
       "url": "http://dck3uph4snv52mgdsckpkhted3h25nv2ejisedqvskfk6la27rot3xqd.onion/health",
-      "err": "curl: (28) Connection timed out after 12016 milliseconds\n",
+      "err": "curl: (28) Connection timed out after 12034 milliseconds\n",
       "snippet": ""
     },
-    "seven_http": "000",
-    "nucleus_http": "000"
+    "seven_http": "200",
+    "nucleus_http": "200"
   },
   "doors": {
     "funnel": "https://johns-macbook-air.tail41d284.ts.net/",
