@@ -1,14 +1,14 @@
 {
   "schema": "taberna_access_card.v1",
-  "ts": "2026-12-19T08:35:08.323362+00:00",
+  "ts": "2026-12-19T11:20:34.706633+00:00",
   "rule": "receipts before claim · do not invent HTTP",
   "lamps": {
     "local_8742": true,
     "funnel_declared_8742": true,
     "funnel_https": true,
-    "onion": true,
+    "onion": false,
     "github_letterbox": true,
-    "seven": true,
+    "seven": false,
     "nucleus": true
   },
   "evidence": {
@@ -41,13 +41,13 @@
     },
     "funnel_status_preview": "\n# Funnel on:\n#     - https://johns-macbook-air.tail41d284.ts.net\n\nhttps://johns-macbook-air.tail41d284.ts.net (Funnel on)\n|-- /          proxy http://127.0.0.1:8742\n|-- /house-mcp proxy http://127.0.0.1:8768\n\n",
     "onion": {
-      "ok": true,
-      "http": "200",
+      "ok": false,
+      "http": "000",
       "url": "http://dck3uph4snv52mgdsckpkhted3h25nv2ejisedqvskfk6la27rot3xqd.onion/health",
-      "err": "",
-      "snippet": "{   \"ok\": true,   \"name\": \"Taberna Nexo limiar da raposa Aurora\",   \"slug\": \"tab"
+      "err": "curl: (28) Operation timed out after 12070 milliseconds with 0 bytes received\n",
+      "snippet": ""
     },
-    "seven_http": "200",
+    "seven_http": "000",
     "nucleus_http": "200"
   },
   "doors": {
